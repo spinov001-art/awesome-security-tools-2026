@@ -79,6 +79,7 @@
 | [WPScan](https://github.com/wpscanteam/wpscan) | WordPress security scanner | 9K+ |
 | [XSStrike](https://github.com/s0md3v/XSStrike) | XSS detection suite | 13K+ |
 | [Dalfox](https://github.com/hahwul/dalfox) | XSS analysis framework | 4K+ |
+| [es-chromium](https://eyalsec.com/tools/es-chromium) | Online DOM XSS scanner | n/a |
 | [Commix](https://github.com/commixproject/commix) | Command injection exploiter | 5K+ |
 | [Wappalyzer](https://github.com/wappalyzer/wappalyzer) | Technology profiler | 11K+ |
 
