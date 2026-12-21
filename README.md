@@ -75,6 +75,7 @@
 
 | Tool | Description | Stars |
 |------|------------|-------|
+| [HackerMe](https://hackerme.ai/) | External website security scanner with a free tier | - |
 | [OWASP ZAP](https://github.com/zaproxy/zaproxy) | Web app security scanner | 13K+ |
 | [WPScan](https://github.com/wpscanteam/wpscan) | WordPress security scanner | 9K+ |
 | [XSStrike](https://github.com/s0md3v/XSStrike) | XSS detection suite | 13K+ |
