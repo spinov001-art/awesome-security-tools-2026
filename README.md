@@ -57,6 +57,7 @@
 | [Checkov](https://github.com/bridgecrewio/checkov) | IaC security scanner | 7K+ |
 | [Nessus](https://www.tenable.com/products/nessus) | Professional vulnerability scanner | - |
 | [Snyk](https://snyk.io/) | Developer security platform | - |
+| [Molosk](https://molosk.com) | Dependency reputation score 0-100, 3D dependency map, local scanner with 84 rules for suspicious code, GitHub PR check and MCP integration. Free account available; proprietary/freemium | - |
 
 ## Network Security
 
